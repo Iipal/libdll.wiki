@@ -1,8 +1,8 @@
 ### Synopsis:
 ```c
-bool dll_findkey(dll_t *restrict dll,
+dll_obj_t *dll_findkey(dll_t *restrict dll,
     f_dll_obj_handler fn_serach);
-bool dll_findkeyr(dll_t *restrict dll,
+dll_obj_t *dll_findkeyr(dll_t *restrict dll,
     f_dll_obj_handler fn_serach);
 ```
 
