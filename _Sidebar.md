@@ -13,5 +13,6 @@ Sidebar
       - [dll_del*](https://github.com/Iipal/libdll/wiki/dll_del*)
       - [dll_free*](https://github.com/Iipal/libdll/wiki/dll_free*)
       - [dll_strerr](https://github.com/Iipal/libdll/wiki/dll_strerr)
+      - [dll_perror](https://github.com/Iipal/libdll/wiki/dll_perror)
    - [Types](https://github.com/Iipal/libdll/wiki/Types)
    - [Bits](https://github.com/Iipal/libdll/wiki/Bits)
