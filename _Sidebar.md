@@ -5,5 +5,6 @@ Sidebar
       - [dll_new](https://github.com/Iipal/libdll/wiki/dll_new)
       - [dll_push*](https://github.com/Iipal/libdll/wiki/dll_push*)
       - [dll_pop*](https://github.com/Iipal/libdll/wiki/dll_pop*)
+      - [dll_get*](https://github.com/Iipal/libdll/wiki/dll_get*)
    - [Types](https://github.com/Iipal/libdll/wiki/Types)
    - [Bits](https://github.com/Iipal/libdll/wiki/Bits)
