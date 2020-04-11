@@ -2,6 +2,9 @@
 ```c
 bool dll_del(dll_t *restrict dll,
     dll_obj_t *restrict dll_obj);
+size_t dll_deln(dll_t *restrict dll,
+    size_t start,
+    size_t n);
 
 bool dll_delkey(dll_t *restrict dll,
     f_dll_obj_handler fn_search_del);
