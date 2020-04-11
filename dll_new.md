@@ -14,7 +14,7 @@ For specifying behavior for this object - set `bits` using this [bits](https://g
 !! Strongly recommended to setup `fn_del` if you allocating memory inside `data`
 
 ### Return value:
-NULL:
+Pointer to the allocated memory otherwise NULL if:
  - memory allocation failed
  - if `DLL_BIT_DUP` specified:
    - failed to allocate memory for duplicate `size`-n bytes of `data`
