@@ -9,7 +9,7 @@ Allocate a new list.
 For specifying behavior for the list - set `bits` using this [bits](https://github.com/Iipal/libdll/wiki/Bits)
 
 ### Return value:
-NULL:
+Pointer to the allocated memory otherwise NULL if:
  - memory allocation failed
  - if `DLL_BIT_EIGN` is not specified:
    - passed invalid `bits` mask
