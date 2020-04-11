@@ -4,4 +4,4 @@ Welcome to the libdll documentation!
 
 [Types](https://github.com/Iipal/libdll/wiki/Types)
 
-[Types](https://github.com/Iipal/libdll/wiki/Bits)
+[Bits](https://github.com/Iipal/libdll/wiki/Bits)
