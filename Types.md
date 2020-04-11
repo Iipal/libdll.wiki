@@ -1,5 +1,15 @@
 ## dll_t
 ```c
+typedef struct s_dll {
+	dll_obj_t *restrict	head;
+	dll_obj_t *restrict	last;
+	size_t	objs_count;
+	dll_bits_t	bits;
+} __attribute__((aligned(__BIGGEST_ALIGNMENT__))) dll_t;
+```
+
+## dll_obj_t
+```c
 typedef struct s_dll_obj {
 	struct s_dll_obj *restrict	next;
 	struct s_dll_obj *restrict	prev;
@@ -8,16 +18,6 @@ typedef struct s_dll_obj {
 	f_dll_obj_data_del	del;
 	dll_bits_t	bits;
 } __attribute__((aligned(__BIGGEST_ALIGNMENT__))) dll_obj_t;
-```
-
-## dll_obj_t
-```c
-typedef struct s_dll {
-	dll_obj_t *restrict	head;
-	dll_obj_t *restrict	last;
-	size_t	objs_count;
-	dll_bits_t	bits;
-} __attribute__((aligned(__BIGGEST_ALIGNMENT__))) dll_t;
 ```
 
 ## dll_bits_t
