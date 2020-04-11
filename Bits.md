@@ -2,7 +2,7 @@ Set-up internal bits mask for each object in list(only in dll_new/dll_push*):
 ### Available bits for [dll_init](https://github.com/Iipal/libdll/wiki/dll_init):
  - DLL_BIT_DFLT
  - DLL_BIT_EIGN
-### Available bits for [dll_new](https://github.com/Iipal/libdll/wiki/dll_init), [dll_push*](https://github.com/Iipal/libdll/wiki/dll_pushfront):
+### Available bits for [dll_new](https://github.com/Iipal/libdll/wiki/dll_init), [dll_push*](https://github.com/Iipal/libdll/wiki/dll_push*):
  - DLL_BIT_DFLT
  - DLL_BIT_EIGN
  - DLL_BIT_DUP
