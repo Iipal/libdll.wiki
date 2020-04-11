@@ -8,6 +8,7 @@ Sidebar
       - [dll_get*](https://github.com/Iipal/libdll/wiki/dll_get*)
       - [dll_findkey](https://github.com/Iipal/libdll/wiki/dll_findkey)
       - [dll_findid](https://github.com/Iipal/libdll/wiki/dll_findid)
+      - [dll_dup](https://github.com/Iipal/libdll/wiki/dll_dup)
       - [dll_print*](https://github.com/Iipal/libdll/wiki/dll_print*)
       - [dll_unlink](https://github.com/Iipal/libdll/wiki/dll_unlink)
       - [dll_del*](https://github.com/Iipal/libdll/wiki/dll_del*)
