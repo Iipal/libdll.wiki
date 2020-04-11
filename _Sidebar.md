@@ -9,5 +9,6 @@ Sidebar
       - [dll_findkey](https://github.com/Iipal/libdll/wiki/dll_findkey)
       - [dll_findid](https://github.com/Iipal/libdll/wiki/dll_findid)
       - [dll_print*](https://github.com/Iipal/libdll/wiki/dll_print*)
+      - [dll_unlink](https://github.com/Iipal/libdll/wiki/dll_unlink)
    - [Types](https://github.com/Iipal/libdll/wiki/Types)
    - [Bits](https://github.com/Iipal/libdll/wiki/Bits)
