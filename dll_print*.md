@@ -9,11 +9,11 @@ bool dll_print(const dll_t *restrict dll,
 bool dll_printr(const dll_t *restrict dll,
     f_dll_obj_handler_index fn_print_idx);
 
-bool dll_printn(const dll_t *restrict dll,
+size_t dll_printn(const dll_t *restrict dll,
     f_dll_obj_handler_index fn_print_idx,
     size_t start,
     size_t n);
-bool dll_printnr(const dll_t *restrict dll,
+size_t dll_printnr(const dll_t *restrict dll,
     f_dll_obj_handler_index fn_print_idx,
     size_t start,
     size_t n);
@@ -26,7 +26,7 @@ bool dll_printnr(const dll_t *restrict dll,
 - `dll_printnr`: Printing at most `n` objects starts from index `start` via `fn_print_idx` to start of list
 
 ### Return value:
-`true` when all objects printed otherwise `false` if:
+`true` or count of printed objects otherwise `false` if:
  - `dll` is NULL
  - if `DLL_BIT_EIGN` is not specified:
    - `fn_print_idx` is NULL
