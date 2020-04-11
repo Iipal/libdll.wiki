@@ -1,1 +1,2 @@
 - [dll_init](https://github.com/Iipal/libdll/wiki/dll_init)
+- [dll_new](https://github.com/Iipal/libdll/wiki/dll_new)
