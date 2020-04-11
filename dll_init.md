@@ -6,7 +6,7 @@ dll_t *dll_init(dll_bits_t bits);
 ### Description:
 Allocate a new list.
 
-For specifying behavior for the list - set `bits` using `DLL_BIT*`
+For specifying behavior for the list - set `bits` using this [bits](https://github.com/Iipal/libdll/wiki/Bits)
 
 ### Return value:
 NULL:
