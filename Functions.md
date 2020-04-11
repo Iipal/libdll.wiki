@@ -1,0 +1,1 @@
+- [dll_init](https://github.com/Iipal/libdll/wiki/dll_init)
