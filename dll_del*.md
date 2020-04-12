@@ -7,9 +7,11 @@ size_t dll_deln(dll_t *restrict dll,
     size_t n);
 
 bool dll_delkey(dll_t *restrict dll,
-    f_dll_obj_handler fn_search_del);
+    f_dll_obj_handler fn_search_del,
+    void *restrict any_data);
 bool dll_delkeyr(dll_t *restrict dll,
-    f_dll_obj_handler fn_search_del);
+    f_dll_obj_handler fn_search_del,
+    void *restrict any_data);
 
 bool dll_delid(dll_t *restrict dll,
     size_t index);
@@ -24,6 +26,8 @@ bool dll_delidr(dll_t *restrict dll,
 - `dll_delkeyr`: Delete object by data(key) from end via [dll_findkeyr](https://github.com/Iipal/libdll/wiki/dll_findkey)
 - `dll_delid`: Delete object by index via [dll_findid](https://github.com/Iipal/libdll/wiki/dll_findid)
 - `dll_delidr`: Delete object by index via [dll_findidr](https://github.com/Iipal/libdll/wiki/dll_findid)
+
+The third argument(`any_data`) in `dll_delkey` and `dll_delkeyr`provided for more flexible use as in [dll_findkey](https://github.com/Iipal/libdll/wiki/dll_findkey)
 
 ### Return value:
 - `dll_deln`: count of deleted objects otherwise 0 if:
