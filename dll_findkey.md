@@ -1,14 +1,18 @@
 ### Synopsis:
 ```c
 dll_obj_t *dll_findkey(const dll_t *restrict dll,
-    f_dll_obj_handler fn_serach);
+    f_dll_obj_handler fn_serach,
+    void *restrict any_data);
 dll_obj_t *dll_findkeyr(const dll_t *restrict dll,
-    f_dll_obj_handler fn_serach);
+    f_dll_obj_handler fn_serach,
+    void *restrict any_data);
 ```
 
 ### Description:
 - `dll_findkey`: Find object by data(key) from start
 - `dll_findkeyr`: Find object by data(key) from end
+
+The third argument(`any_data`) provided for more flexible use. It's just will be the second argument to your `fn_search` handler
 
 ### Return value:
 Pointer to desired object:
