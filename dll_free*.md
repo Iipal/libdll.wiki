@@ -1,6 +1,6 @@
 ### Synopsis:
 ```c
-bool dll_free(dll_t *restrict dll);
+bool dll_free(dll_t *restrict *restrict dll);
 bool dll_freeobj(dll_obj_t *restrict dll_obj);
 ```
 
