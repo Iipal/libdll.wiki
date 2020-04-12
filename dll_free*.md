@@ -1,7 +1,7 @@
 ### Synopsis:
 ```c
 bool dll_free(dll_t *restrict *restrict dll);
-bool dll_freeobj(dll_obj_t *restrict dll_obj);
+bool dll_freeobj(dll_obj_t *restrict *restrict dll_obj);
 ```
 
 ### Description:
