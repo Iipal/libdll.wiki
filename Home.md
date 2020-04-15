@@ -2,7 +2,7 @@
 
 **Why? Because.**
 
-It's the _fastest_ library for work with lists, manipulating with them and also with its own errno codes\messages and __Garbage Collector__.
+It's the _fastest_ library for work with lists, manipulating with them and also with its own errno codes\messages.
 
 Just try it.
 
