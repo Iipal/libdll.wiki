@@ -3,10 +3,17 @@
 dll_t *dll_dup(const dll_t *restrict dll,
     size_t start,
     size_t n);
+
+dll_t *dll_dupkey(const dll_t *restrict dll,
+    dll_obj_handler_fn_t,
+    void *restrict any_data,
+    size_t start,
+    size_t n);
 ```
 
 ### Description:
-Creating a duplicate list with at most `n` objects from `dll` list, starting from `start` indexed object
+dll_dup: Creating a duplicate list with at most `n` objects from `dll` list, starting from `start` indexed object.
+dll_dupkey: The same as dll_dup, but duplicating only objects for which `fn_match` handler returns a zero.
 
 ### Return value:
 Pointer to new duplicated list otherwise NULL if:
